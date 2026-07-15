@@ -1,0 +1,71 @@
+:root {
+  color-scheme: light;
+  --font-sans:
+    'Segoe UI', 'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans CJK SC', 'Helvetica Neue', Arial,
+    sans-serif;
+  --font-mono: 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+
+  --page: #f3f6f5;
+  --surface: #ffffff;
+  --surface-subtle: #f7f9f8;
+  --surface-strong: #e9efed;
+  --ink: #172421;
+  --ink-muted: #53635f;
+  --ink-soft: #5b6965;
+  --line: #d7e0dd;
+  --line-strong: #b9c7c3;
+  --primary: #0d5b57;
+  --primary-hover: #084a47;
+  --primary-soft: #dcecea;
+  --primary-contrast: #f8fffd;
+  --added: #246846;
+  --added-soft: #e1f1e7;
+  --removed: #96383e;
+  --removed-soft: #f6e5e6;
+  --changed: #765018;
+  --changed-soft: #f5edda;
+  --pending: #874312;
+  --pending-soft: #f8e7d8;
+  --info: #386d91;
+  --info-soft: #e4eef5;
+
+  --shadow-soft: 0 18px 60px rgb(19 68 63 / 10%);
+  --shadow-panel: 0 12px 30px rgb(20 52 48 / 9%);
+  --radius-card: 14px;
+  --radius-control: 9px;
+  --radius-small: 6px;
+  --header-height: 72px;
+  --content-max: 1440px;
+  --z-header: 20;
+  --z-overlay: 40;
+  --z-toast: 60;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --page: #111816;
+  --surface: #17201e;
+  --surface-subtle: #1c2724;
+  --surface-strong: #25322f;
+  --ink: #ecf4f1;
+  --ink-muted: #aab8b4;
+  --ink-soft: #9aa8a4;
+  --line: #33413d;
+  --line-strong: #4a5b56;
+  --primary: #61aaa3;
+  --primary-hover: #79bbb5;
+  --primary-soft: #203c39;
+  --primary-contrast: #0f1d1b;
+  --added: #75b995;
+  --added-soft: #21392d;
+  --removed: #df8589;
+  --removed-soft: #432a2d;
+  --changed: #d3ac63;
+  --changed-soft: #403723;
+  --pending: #e29a5f;
+  --pending-soft: #422f22;
+  --info: #80afd0;
+  --info-soft: #243746;
+  --shadow-soft: 0 18px 60px rgb(0 0 0 / 24%);
+  --shadow-panel: 0 12px 30px rgb(0 0 0 / 20%);
+}

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">清单差异雷达 BOQ Diff</title>
+  <desc id="description">Local-first Excel BOQ comparison for construction cost review</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7faf9"/>
+      <stop offset="1" stop-color="#e5f0ed"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="22" flood-color="#0f4c4c" flood-opacity=".12"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#background)"/>
+  <path d="M0 508C191 452 321 478 489 528s333 55 711-46v148H0Z" fill="#0f4c4c" opacity=".06"/>
+
+  <g transform="translate(86 84)" filter="url(#shadow)">
+    <rect width="150" height="150" rx="36" fill="#0f4c4c"/>
+    <circle cx="75" cy="75" r="49" fill="none" stroke="#9bc5be" stroke-width="5" opacity=".72"/>
+    <circle cx="75" cy="75" r="29" fill="none" stroke="#d9ebe7" stroke-width="5" opacity=".92"/>
+    <path d="M75 25v100M25 75h100" stroke="#d9ebe7" stroke-width="3" opacity=".34"/>
+    <path d="M75 75l35-32" stroke="#f3f8f7" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="107" cy="46" r="13" fill="#e8792e" stroke="#fff7ed" stroke-width="5"/>
+    <circle cx="75" cy="75" r="8" fill="#f3f8f7"/>
+  </g>
+
+  <text x="86" y="315" fill="#153b3b" font-family="Inter, 'Segoe UI', 'Microsoft YaHei', system-ui, sans-serif" font-size="70" font-weight="760">清单差异雷达</text>
+  <text x="90" y="382" fill="#0f4c4c" font-family="Inter, 'Segoe UI', 'Microsoft YaHei', system-ui, sans-serif" font-size="40" font-weight="650" letter-spacing="1">BOQ DIFF</text>
+  <text x="90" y="454" fill="#446461" font-family="Inter, 'Segoe UI', 'Microsoft YaHei', system-ui, sans-serif" font-size="30">工程量清单的 Git Diff</text>
+  <text x="90" y="503" fill="#5e7774" font-family="Inter, 'Segoe UI', 'Microsoft YaHei', system-ui, sans-serif" font-size="24">浏览器本地对比 · 可解释匹配 · Excel 复核报告</text>
+
+  <g transform="translate(775 104)" filter="url(#shadow)">
+    <rect width="330" height="390" rx="26" fill="#fff"/>
+    <rect x="30" y="34" width="270" height="30" rx="8" fill="#dbe9e6"/>
+    <rect x="30" y="92" width="80" height="14" rx="7" fill="#72938f"/>
+    <rect x="126" y="92" width="98" height="14" rx="7" fill="#72938f" opacity=".55"/>
+    <rect x="240" y="92" width="60" height="14" rx="7" fill="#72938f" opacity=".4"/>
+    <g transform="translate(30 130)">
+      <rect width="270" height="54" rx="10" fill="#edf7f1"/>
+      <circle cx="24" cy="27" r="7" fill="#2f855a"/>
+      <rect x="44" y="18" width="104" height="9" rx="4.5" fill="#4d6c68"/>
+      <rect x="44" y="33" width="74" height="7" rx="3.5" fill="#9ab0ad"/>
+      <rect x="208" y="21" width="42" height="12" rx="6" fill="#9ed5b4"/>
+    </g>
+    <g transform="translate(30 198)">
+      <rect width="270" height="54" rx="10" fill="#fff7e8"/>
+      <circle cx="24" cy="27" r="7" fill="#d97706"/>
+      <rect x="44" y="18" width="128" height="9" rx="4.5" fill="#4d6c68"/>
+      <rect x="44" y="33" width="92" height="7" rx="3.5" fill="#9ab0ad"/>
+      <rect x="204" y="21" width="46" height="12" rx="6" fill="#f4c77f"/>
+    </g>
+    <g transform="translate(30 266)">
+      <rect width="270" height="54" rx="10" fill="#fff0ee"/>
+      <circle cx="24" cy="27" r="7" fill="#c2413a"/>
+      <rect x="44" y="18" width="112" height="9" rx="4.5" fill="#4d6c68"/>
+      <rect x="44" y="33" width="86" height="7" rx="3.5" fill="#9ab0ad"/>
+      <rect x="208" y="21" width="42" height="12" rx="6" fill="#efaaa3"/>
+    </g>
+    <rect x="30" y="340" width="270" height="18" rx="9" fill="#0f4c4c" opacity=".16"/>
+  </g>
+</svg>

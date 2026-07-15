@@ -1,0 +1,90 @@
+name: Bug report
+description: Report reproducible incorrect behavior in BOQ Diff.
+title: '[Bug]: '
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a problem. Never attach a real project workbook, client information, bid amount, credential, proprietary commercial-software export, or copyrighted pricing database. Reproduce the issue with built-in demo data or a minimal workbook created from scratch with entirely fictional values. Report security vulnerabilities through the private advisory link instead.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Import or parsing
+        - Worksheet or field mapping
+        - Matching or confirmation
+        - Differences or amount impact
+        - Filtering or detail panel
+        - Excel export
+        - Privacy or data clearing
+        - Accessibility or keyboard use
+        - Build or deployment
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: Use an exact release, commit SHA, or state that you are using the planned demo.
+      placeholder: v0.1.0, commit abc1234, or planned demo
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the incorrect behavior and its impact without including confidential data.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+      placeholder: |
+        1. Load the built-in demo data
+        2. Select ...
+        3. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include operating system, browser and version, deployment URL or local command, file format, approximate fictional file size, and sheet row count.
+      placeholder: Windows 11, Chrome 136, local npm run dev, .xlsx, 2 MB, 450 rows
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sanitized evidence
+      description: Add console errors or screenshots only after checking every visible value. Prefer the built-in fictional demo. Do not paste workbook rows from a real project.
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Data and verification checklist
+      options:
+        - label: I searched existing issues and reproduced this on the stated version.
+          required: true
+        - label: This report contains no real project, company, person, credential, proprietary template, or protected pricing data.
+          required: true
+        - label: This is not a security vulnerability that should be reported privately.
+          required: true

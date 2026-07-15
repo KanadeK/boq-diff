@@ -1,0 +1,73 @@
+name: Feature request
+description: Propose a focused improvement that respects BOQ Diff's product boundary.
+title: '[Feature]: '
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        BOQ Diff v0.1.0 is intentionally limited to comparing two BOQ worksheets. Review docs/ROADMAP.md before proposing a later-version capability. Do not include real project data.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: Describe the construction-cost review problem, who experiences it, and the current workaround.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Explain the smallest user-visible behavior that would solve the problem.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: roadmap
+    attributes:
+      label: Likely scope
+      options:
+        - v0.1 bug or usability improvement
+        - v0.2 multi-sheet or mapping-template work
+        - v0.3 CostLint mechanical checks
+        - v0.4 local cross-project comparison
+        - v0.5 desktop or very-large-workbook optimization
+        - Not currently on the roadmap
+    validations:
+      required: true
+
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Example workflow with fictional data
+      description: Give a concrete input, action, and expected output without using a real project.
+    validations:
+      required: true
+
+  - type: textarea
+    id: privacy
+    attributes:
+      label: Privacy, security, and explainability impact
+      description: State whether the proposal changes local processing, persistence, network access, matching rules, or exported data.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I reviewed the roadmap and existing issues.
+          required: true
+        - label: The proposal does not depend on undisclosed real project data or a proprietary commercial template.
+          required: true
+        - label: I understand that BOQ Diff does not replace professional cost judgment or determine compliance.
+          required: true

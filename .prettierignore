@@ -1,0 +1,9 @@
+coverage
+dist
+docs/screenshots
+node_modules
+playwright-report
+test-results
+tests/fixtures
+*.bundle
+*.svg

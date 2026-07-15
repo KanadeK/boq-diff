@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/KanadeK/boq-diff/security/advisories/new
+    about: Report suspected vulnerabilities privately. Do not open a public issue.
+  - name: Usage and matching documentation
+    url: https://github.com/KanadeK/boq-diff/tree/main/docs
+    about: Review the workflow, matching, privacy, and roadmap documentation first.
